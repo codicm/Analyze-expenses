@@ -1,0 +1,58 @@
+Welcome to the Tracking Expenses - a simple Python project designed to help you keep track of your Person in House s' earnings and expenses. This tool allows you to effortlessly manage family finances by adding members, recording their earnings, and calculating the remaining balance after deducting expenses.
+
+</div>
+
+
+## Introduction
+
+Managing a family's finances can be challenging, especially when dealing with multiple sources of income and various expenses. The Tracking Expenses simplifies this task by providing a user-friendly interface to:
+
+- Add Person in House s
+- Record Earnings for Each Person in House
+- Track Expenses
+- Calculate Remaining Balance
+
+With this tool, you can easily monitor and manage your family's financial situation.
+
+## Features
+
+- **Add Person in House s:** Start by adding the names of Person in House s whose earnings and expenses you want to track.
+- **Record Earnings:** Record the earnings for each Person in House . The tracker calculates the total earnings for the family.
+- **Track Expenses:** Log various expenses, and the tracker deducts these from the total earnings, showing the remaining balance.
+- **User-Friendly Interface:**
+
+The Expense Tracker features a simple and easy-to-navigate interface, ensuring a seamless user experience, allowing you to effortlessly manage your family's financial data.
+
+## How to Use
+
+1. **Add Person in House s:**
+
+   - Run the and choose the option to add Person in House s.
+   - Enter the names of the Person in House s you want to track.
+
+2. **Record Earnings:**
+
+   - Select the option to record earnings.
+   - Specify the earnings for each Person in House .
+
+3. **Track Expenses:**
+   - Log expenses for various categories (e.g., groceries, bills).
+   - The application automatically calculates the remaining balance after deducting expenses.
+
+## Installation
+
+1. Clone the repository:
+
+2. Install the required dependencies
+
+   ```bash
+    pip install -r requirements.txt
+   ```
+
+3. Run the Application
+
+   Now you can run the Tracking Expenses application using Streamlit:
+
+   ```bash
+   streamlit run app.py
+   ```

@@ -1,0 +1,111 @@
+/* Hide Streamlit elements */
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
+
+/* Animated background keyframes */
+@keyframes shimmer {
+    0% {
+        opacity: 0.4;
+        transform: translateX(-100%);
+    }
+    50% {
+        opacity: 0.8;
+    }
+    100% {
+        opacity: 0.4;
+        transform: translateX(100%);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 0.6;
+    }
+}
+
+@keyframes wave {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-30px);
+    }
+}
+
+/* Style the main app container */
+.stApp {
+    background-color: #000000;
+    background-image: 
+        linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.08) 50%, transparent 70%),
+        linear-gradient(-45deg, transparent 30%, rgba(255, 255, 255, 0.08) 50%, transparent 70%);
+    background-size: 100px 100px, 100px 100px;
+    background-attachment: fixed;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Style the main view container */
+[data-testid="stAppViewContainer"] {
+    background-color: #000000;
+    background-image: 
+        linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.08) 50%, transparent 70%),
+        linear-gradient(-45deg, transparent 30%, rgba(255, 255, 255, 0.08) 50%, transparent 70%);
+    background-size: 100px 100px, 100px 100px;
+    background-attachment: fixed;
+    color: #FFFF00;
+    position: relative;
+}
+
+/* Animated shimmer overlay */
+[data-testid="stAppViewContainer"]::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.2),
+        transparent
+    );
+    animation: shimmer 4s infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Animated pulse overlay */
+[data-testid="stAppViewContainer"]::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.15) 0%, transparent 50%);
+    animation: pulse 6s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Make all text yellow and ensure it's above overlay */
+[data-testid="stAppViewContainer"] * {
+    color: #FFFF00 !important;
+    position: relative;
+    z-index: 1;
+}
